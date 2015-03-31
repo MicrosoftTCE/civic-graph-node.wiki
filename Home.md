@@ -1,4 +1,4 @@
-Civic Graph Wiki(formerly known as Athena Civic Insights)
+Welcome to the Civic Graph Wiki!
 ======================
 
 [Civic Graph](http://civicgraph.io/) is a web application for better understanding the field of civic technology through an intuitive and interactive graphical network view. Nodes represent entities, which could consist of people or organizations involved in the field of civic technology. The links among the entities represent the types of relationships or connections these entities share.
