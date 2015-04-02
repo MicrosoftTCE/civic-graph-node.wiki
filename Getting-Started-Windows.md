@@ -1,5 +1,3 @@
-## Setting up the Environment
-
 
 ### 1. Cloning the repository
 
