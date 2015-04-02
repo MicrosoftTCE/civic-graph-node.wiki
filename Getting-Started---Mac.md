@@ -17,6 +17,8 @@ localhost:8888/phpMyAdmin/?lang=en
 ```
 applications/mamp/phpMyAdmin/config.inc.php
 ```
+
+ ![Alt Text](https://raw.githubusercontent.com/microsoftny/athena-civic/master/screenshots/setup-mac/configinc.png "Config.inc.php Screenshot")
 5. Update the credentials.js file with the localhost login so it looks like this:
 
  ![Alt Text](https://raw.githubusercontent.com/microsoftny/athena-civic/master/screenshots/setup-mac/credentialsjs.png "Credentials Screenshot")
