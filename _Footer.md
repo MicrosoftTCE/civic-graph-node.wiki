@@ -1,1 +1,1 @@
-Home | About | Setup Guide - Mac | Setup Guide - Windows | Creative Commons License 2015
+[Introduction](https://github.com/microsoftny/civic-graph/wiki) | [Setup Guide - Mac](https://github.com/microsoftny/civic-graph/wiki/Getting-Started---Mac) | [Setup Guide - Windows](https://github.com/microsoftny/civic-graph/wiki/Getting-Started-Windows) | [Workflow](https://github.com/microsoftny/civic-graph/wiki/Github-Workflow) | Creative Commons License 2015
