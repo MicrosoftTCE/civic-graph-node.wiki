@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/microsoftny/civic-graph/wiki) 
-* Getting Started
+* Setup Guides
     * [Mac](https://github.com/microsoftny/civic-graph/wiki/Getting-Started---Mac)
     * [Windows](https://github.com/microsoftny/civic-graph/wiki/Getting-Started-Windows)
 * Development Guides
