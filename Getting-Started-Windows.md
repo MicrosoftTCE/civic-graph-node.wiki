@@ -39,7 +39,7 @@ http://localhost:3000
 ```
 3. Your terminal (if you're using one) will look like this:
 ```
-> athena-express@0.0.1 start /Users/Fatima/Documents/MSFT/civic-graph/civic-graph
+> athena-express@0.0.1 start /directory/leading/to/civic/graph/repo
 > node ./bin/www
 
 GET / 304 630ms
