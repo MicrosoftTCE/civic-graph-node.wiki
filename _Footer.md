@@ -1,1 +1,1 @@
-Footer test
+Home | About | Setup Guide - Mac | Setup Guide - Windows | Creative Commons License 2015
