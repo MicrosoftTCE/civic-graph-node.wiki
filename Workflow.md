@@ -1,15 +1,18 @@
-The technology:
+## **Setting up your Workflow**
 
-ExpressJS + BackboneJS
-NodeJS
-Sql
-LAMP/MAMP/server stack
-grunt to run task automation
-jade templating
+Before you can start **developing** Civic-Graph, you'll need to **install**:
 
-Getting started:
+* [NodeJS](https://nodejs.org/)
+* A stack server of your choice
+  * [MAMP/MAMP Pro](https://www.mamp.info/en/downloads/)
+  * [WAMP](http://www.wampserver.com/en/)
+* [MySQL](http://dev.mysql.com/downloads/)
 
-Installations:
-	SQL 
-	SERVER STACK of choice
-	NodeJS
+You'll also need some **familiarity** with:
+* [D3js](https://github.com/mbostock/d3/wiki)
+* [Backbonejs](http://backbonejs.org/)
+* [Expressjs](http://expressjs.com/)
+* [Grunt](http://gruntjs.com/) 
+* [Jade](http://jade-lang.com/)
+* [MetroUI](http://metroui.org.ua/)
+* [Azure Web Services](https://azure.microsoft.com/en-us/)
