@@ -1,1 +1,1 @@
-[Introduction](https://github.com/microsoftny/civic-graph/wiki) | [Setup](https://github.com/microsoftny/civic-graph/wiki/Setup) | [Develop](https://github.com/microsoftny/civic-graph/wiki/Github-Workflow) | Creative Commons 2015
+[Introduction](https://github.com/microsoftny/civic-graph/wiki) | [Mac -Setup](https://github.com/microsoftny/civic-graph/wiki/Getting-Started---Mac) | [Windows -Setup](https://github.com/microsoftny/civic-graph/wiki/Getting-Started---Windows) | [Develop](https://github.com/microsoftny/civic-graph/wiki/Github-Workflow) | Creative Commons 2015
