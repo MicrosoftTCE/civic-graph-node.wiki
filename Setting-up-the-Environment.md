@@ -3,10 +3,10 @@
 Before you can start **developing** Civic-Graph, you'll need to **install**:
 
 * [NodeJS](https://nodejs.org/)
+* [MySQL](http://dev.mysql.com/downloads/)
 * A stack server of your choice
   * [MAMP/MAMP Pro](https://www.mamp.info/en/downloads/)
   * [WAMP](http://www.wampserver.com/en/)
-* [MySQL](http://dev.mysql.com/downloads/)
 
 You'll also need some **familiarity** with:
 * [D3js](https://github.com/mbostock/d3/wiki)
