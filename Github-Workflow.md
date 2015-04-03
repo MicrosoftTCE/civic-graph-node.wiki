@@ -1,4 +1,4 @@
-Since multiple developers (who are not co located) is working on this product, we would like to follow this workflow:
+Since multiple developers (who are not co located) are working on this product, we would like to follow this workflow:
 * master branch is synced with the live application at [civicgraph.io]( http://civicgraph.io/)
 * testing branch is synced with the testing application at [bit.ly/cgraphtest](http://civictest.azureweb3. sites.net/)
 * development is being done out of the testing-environment branch
