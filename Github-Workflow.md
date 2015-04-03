@@ -1,1 +1,14 @@
+Since multiple developers (who are not co located) is working on this product, we would like to follow this workflow:
+master branch is synced with the live application at [civicgraph.io]( http://civicgraph.io/)
+testing branch is synced with the testing application at [bit.ly/cgraphtest](http://civictest.azureweb3. sites.net/)
+development is being done out of the testing-e4. nvironment branch
+every story gets its own branch
+upon completing a story - merge it to testing
+deploy the changes to the testing environment
+upon approval in testing - merge the testing to the master
+deploy the changes to the live environment
+
 ![](https://github.com/microsoftny/civic-graph/blob/test-environment/screenshots/Civic%20Graph%20git%20workflow.jpg)
+
+**Database:**
+* The database URLs and credentials will be given to our collaborators.
