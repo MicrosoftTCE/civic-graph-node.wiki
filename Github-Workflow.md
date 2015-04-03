@@ -1,6 +1,6 @@
 Since multiple developers (who are not co located) are working on this product, we would like to follow this workflow:
 * master branch is synced with the live application at [civicgraph.io]( http://civicgraph.io/)
-* testing branch is synced with the testing application at [bit.ly/cgraphtest](http://civictest.azureweb3. sites.net/)
+* testing branch is synced with the testing application at [bit.ly/cgraphtest](http://civictest.azurewebsites.net/)
 * development is being done out of the testing branch
 * every story or bug gets its own branch
 * when a story is complete - merge it to the testing branch
