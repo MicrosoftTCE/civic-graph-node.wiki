@@ -12,7 +12,6 @@ git clone https://github.com/microsoftny/civic-graph.git
 localhost/phpmyadmin
 ```
 3. [optional] If you would like to change your root password, you can do so in your localhost.
-4. Navigate to the config.inc.php file to retrieve your local database's credentials. 
 4. Navigate to the config.inc.php file to retrieve your local database's credentials.
 ```
 applications/mamp/phpMyAdmin/config.inc.php
