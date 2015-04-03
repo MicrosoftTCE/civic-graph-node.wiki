@@ -1,4 +1,6 @@
 
+### 0. Did you set up the [Environment?](https://github.com/microsoftny/civic-graph/wiki/Setting-up-the-Environment)
+
 ### 1. Cloning the repository
 
 ```
@@ -17,10 +19,27 @@ applications/mamp/phpMyAdmin/config.inc.php
 ```
 
  ![Alt Text](https://raw.githubusercontent.com/microsoftny/athena-civic/master/screenshots/setup-mac/configinc.png "Config.inc.php Screenshot")
-5. Update the credentials.js file with the localhost login so it looks like this:
-
- ![Alt Text](https://raw.githubusercontent.com/microsoftny/athena-civic/master/screenshots/setup-mac/credentialsjs.png "Credentials Screenshot")
-6. If you're a collaborator, you will be provided the cleardb credentials.
+5. Update the credentials.js file with the localhost login.
+If you are a collaborator, you will have received the 'cleardb' credentials so you can update those, too.
+If both are localhost, you'll still be able to run it locally.
+```
+exports.cred = {
+    'cleardb' : { //you will be provided these credentials if you are a collaborator
+      port: 3306,
+      host: 'localhost',
+      user: 'root',
+      password: 'root',
+      database: 'cdb_c7da98943c'
+    },
+    'localhost' : {
+      port: 3306,
+      host: 'localhost',
+      user: 'root', 
+      password: 'root', //you can change this password in your local phpmyadmin
+      database: 'cdb_c7da98943c'
+    }
+};
+```
 7. Execute the mysqllocal.js script to parse the database
 ```
 node mysqllocal
