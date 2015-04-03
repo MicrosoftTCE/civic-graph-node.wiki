@@ -9,7 +9,7 @@ Before you can start **developing** Civic-Graph, you'll need to **install**:
   * [WAMP](http://www.wampserver.com/en/)
 
 You'll also need some **familiarity** with:
-* [D3js](https://github.com/mbostock/d3/wiki)
+* [D3.js](https://github.com/mbostock/d3/wiki)
 * [Backbonejs](http://backbonejs.org/)
 * [Expressjs](http://expressjs.com/)
 * [Grunt](http://gruntjs.com/) 
