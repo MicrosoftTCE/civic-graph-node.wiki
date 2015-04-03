@@ -3,8 +3,8 @@ Since multiple developers (who are not co located) are working on this product, 
 * testing branch is synced with the testing application at [bit.ly/cgraphtest](http://civictest.azureweb3. sites.net/)
 * development is being done out of the testing branch
 * every story or bug gets its own branch
-* upon completing a story - merge it to the testing branch
-* deploy the changes to the testing branch
+* when a story is complete - merge it to the testing branch
+* deploy the changes on the testing environment
 * upon approval of the changes - merge the testing to the master
 * deploy the changes to the live environment
 
