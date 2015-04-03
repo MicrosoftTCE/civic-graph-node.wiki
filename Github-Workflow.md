@@ -1,1 +1,1 @@
--to be added-
+![](https://github.com/microsoftny/civic-graph/blob/test-environment/screenshots/Civic%20Graph%20git%20workflow.jpg)
