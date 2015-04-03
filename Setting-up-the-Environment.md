@@ -1,4 +1,4 @@
-## **Setting up your Workflow**
+## **Setting up your Environment**
 
 Before you can start **developing** Civic-Graph, you'll need to **install**:
 
