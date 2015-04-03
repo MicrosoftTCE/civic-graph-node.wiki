@@ -1,3 +1,4 @@
+### 0. Did you set up the [Environment?](https://github.com/microsoftny/civic-graph/wiki/Setting-up-the-Environment)
 
 ### 1. Cloning the repository
 
@@ -12,15 +13,58 @@ localhost/phpmyadmin
 ```
 3. [optional] If you would like to change your root password, you can do so in your localhost.
 4. Navigate to the config.inc.php file to retrieve your local database's credentials. 
+4. Navigate to the config.inc.php file to retrieve your local database's credentials.
 ```
-windows/wamp/apps/phpmyAdmin4.1.14
+applications/mamp/phpMyAdmin/config.inc.php
 ```
+You can check your port, user, and password from lines 68-88.
+Here's a snippet of what these lines look like:
+```
+// The $cfg['Servers'] array starts with $cfg['Servers'][1].  Do not use $cfg['Servers'][0].
+// You can disable a server config entry by setting host to ''.
+$i++;
+$cfg['Servers'][$i]['host']          = 'localhost'; // MySQL hostname or IP address
+$cfg['Servers'][$i]['port']          = '8889';          // MySQL port - leave blank for default port
+$cfg['Servers'][$i]['socket']        = '';          // Path to the socket - leave blank for default socket
+$cfg['Servers'][$i]['connect_type']  = 'tcp';       // How to connect to MySQL server ('tcp' or 'socket')
+$cfg['Servers'][$i]['extension']     = 'mysql';     // The php MySQL extension to use ('mysql' or 'mysqli')
+$cfg['Servers'][$i]['compress']      = FALSE;       // Use compressed protocol for the MySQL connection
+                                                    // (requires PHP >= 4.3.0)
+$cfg['Servers'][$i]['controluser']   = '';          // MySQL control user settings
+                                                    // (this user must have read-only
+$cfg['Servers'][$i]['controlpass']   = '';          // access to the "mysql/user"
+                                                    // and "mysql/db" tables).
+                                                    // The controluser is also
+                                                    // used for all relational
+                                                    // features (pmadb)
+$cfg['Servers'][$i]['auth_type']     = 'config';    // Authentication method (config, http or cookie based)?
+$cfg['Servers'][$i]['user']          = 'root';      // MySQL user
+$cfg['Servers'][$i]['password']      = 'root';          // MySQL password (only needed
+                                                    // with 'config' auth_type)
+```
+5. Update the credentials.js file with the localhost login.
+    * If you are a collaborator, you'll be provided the cleardb credentials.
+    * Otherwise, both can be your localhost credentials.
+    * Double check your port setup (MAMP-Preferences-Ports) and change the credentials to match
+```
+exports.cred = {
+    'cleardb' : { //you will be provided these credentials if you are a collaborator
+      port: 3306, //should match your mySQL port in MAMP
+      host: 'localhost',
+      user: 'root',
+      password: 'root',
+      database: 'cdb_c7da98943c'
+    },
+    'localhost' : {
+      port: 3306, //should match your mySQL port in MAMP
+      host: 'localhost',
+      user: 'root', 
+      password: 'root', //you can change this password in your local phpmyadmin
+      database: 'cdb_c7da98943c'
+    }
+};
 
- ![Alt Text](https://raw.githubusercontent.com/microsoftny/athena-civic/master/screenshots/setup-mac/configinc.png "Config.inc.php Screenshot")
-5. Update the credentials.js file with the localhost login so it looks like this:
-
- ![Alt Text](https://raw.githubusercontent.com/microsoftny/athena-civic/master/screenshots/setup-mac/credentialsjs.png "Credentials Screenshot")
-6. If you're a collaborator, you will be provided the cleardb credentials.
+```
 7. Execute the mysqllocal.js script to parse the database
 ```
 node mysqllocal
