@@ -14,7 +14,7 @@ localhost/phpmyadmin
 3. [optional] If you would like to change your root password, you can do so in your localhost.
 4. Navigate to the config.inc.php file to retrieve your local database's credentials.
 ```
-applications/mamp/phpMyAdmin/config.inc.php
+Windows C://wamp//apps/phpmyadmin
 ```
 You can check your port, user, and password from lines 68-88.
 Here's a snippet of what these lines look like:
