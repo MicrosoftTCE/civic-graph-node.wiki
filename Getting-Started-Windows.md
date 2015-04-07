@@ -6,7 +6,7 @@
 git clone https://github.com/microsoftny/civic-graph.git
 ```
 ### 2. Setting up your Local Environment
-1. Turn on your Stack Server (WAMP/MAMP)
+1. Turn on your Stack Server (WAMP/etc)
 2. Inside a browser, access the database's dashboard with:
 ```
 localhost/phpmyadmin
